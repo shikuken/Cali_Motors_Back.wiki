@@ -1,15 +1,15 @@
-ID: HU-06
+# ID: HU-06
 Nombre: Búsqueda avanzada de vehículos
 
-Descripción:
+# Descripción:
 Permitir a compradores filtrar vehículos según sus preferencias.
 
-HU:
+# HU:
 Como comprador,
 quiero buscar vehículos por marca, precio, año y ubicación,
 para encontrar opciones que se ajusten a mi presupuesto.
 
-Restricciones de negocio:
+# Restricciones de negocio:
 
 Los filtros deben permitir rango de precios.
 
