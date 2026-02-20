@@ -1,15 +1,15 @@
-ID: HU-07
+# ID: HU-07
 Nombre: Visualización detallada del vehículo
 
 Descripción:
 Mostrar información completa de un vehículo seleccionado.
 
-HU:
+# HU:
 Como comprador,
 quiero ver todos los detalles del vehículo, incluyendo fotos y datos técnicos,
 para tomar una decisión informada.
 
-Restricciones de negocio:
+# Restricciones de negocio:
 
 Mostrar datos obligatorios: marca, modelo, año, precio, kilometraje.
 
