@@ -1,15 +1,15 @@
-ID: HU-03
+# ID: HU-03
 Nombre: Publicación de vehículo en venta
 
-Descripción:
+# Descripción:
 Permitir que un usuario publique su vehículo en el marketplace.
 
-HU:
+# HU:
 Como vendedor,
 quiero publicar un vehículo con fotos, descripción y precio,
 para ofrecerlo a posibles compradores.
 
-Restricciones de negocio:
+# Restricciones de negocio:
 
 Máximo 10 imágenes por publicación.
 
