@@ -13,8 +13,6 @@ Criterios de aceptación (opcional pero recomendado):
 
 El sistema solicita nombre completo, correo, teléfono y contraseña.
 
-Se envía correo de verificación.
-
 No permite correos duplicados.
 
 Restricciones de negocio:
@@ -23,4 +21,4 @@ El correo electrónico debe ser único.
 
 La contraseña debe tener mínimo 8 caracteres, incluyendo número y mayúscula.
 
-El usuario debe aceptar términos y condiciones.
+El usuario debe aceptar términos y condiciones.(solo checkbox)
