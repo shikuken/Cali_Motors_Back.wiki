@@ -1,15 +1,15 @@
-ID: HU-02
+# ID: HU-02
 Nombre: Autenticación de usuario
 
-Descripción:
+# Descripción:
 Permitir que usuarios registrados accedan a su cuenta de forma segura.
 
-HU:
+# HU:
 Como usuario registrado,
 quiero iniciar sesión con mi correo y contraseña,
 para acceder a mi perfil y gestionar publicaciones.
 
-Restricciones de negocio:
+# Restricciones de negocio:
 
 Máximo 5 intentos fallidos antes de bloqueo temporal.
 
