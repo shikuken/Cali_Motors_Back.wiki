@@ -1,15 +1,15 @@
-ID: HU-09
+# ID: HU-09
 Nombre: Sistema de reputación
 
-Descripción:
+# Descripción:
 Permitir que compradores y vendedores se califiquen mutuamente.
 
-HU:
+# HU:
 Como usuario,
 quiero calificar la experiencia de compra o venta,
 para generar confianza en la comunidad.
 
-Restricciones de negocio:
+# Restricciones de negocio:
 
 Calificación de 1 a 5 estrellas.
 
