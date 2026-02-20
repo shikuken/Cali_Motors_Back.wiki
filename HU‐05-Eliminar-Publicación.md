@@ -1,15 +1,15 @@
-ID: HU-05
+# ID: HU-05
 Nombre: Eliminación de vehículo publicado
 
-Descripción:
+# Descripción:
 Permitir retirar un vehículo del marketplace.
 
-HU:
+# HU:
 Como vendedor,
 quiero eliminar mi publicación cuando ya no esté disponible,
 para evitar recibir más solicitudes.
 
-Restricciones de negocio:
+# Restricciones de negocio:
 
 Si existe una oferta activa, debe confirmarse la eliminación.
 
