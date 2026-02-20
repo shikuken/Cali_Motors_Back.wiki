@@ -1,15 +1,15 @@
-ID: HU-04
+# ID: HU-04
 Nombre: Modificación de publicación
 
-Descripción:
+# Descripción:
 Permitir que el vendedor edite información del vehículo publicado.
 
-HU:
+# HU:
 Como vendedor,
 quiero modificar el precio o información de mi vehículo,
 para mantener actualizada la publicación.
 
-Restricciones de negocio:
+# Restricciones de negocio:
 
 No se puede modificar el historial de ofertas recibidas.
 
